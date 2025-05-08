@@ -1,0 +1,34 @@
+{
+    "manufacturer": "SIEMENS",
+    "model": "3~Mot. 1LA70834AA10-Z",
+    "serial_number": "E0304/323891 01002",
+    "norm": ["IEC/EN 60034"],
+    "standard": "CE",
+    "type": "3~ Motor",
+    "ip_rating": 55,
+    "weight_kg": 12,
+    "insulation_class": "F",
+    "ambient_temperature": null,
+    "configurations": [
+      {
+          "frequency": 50,
+          "V": 230,
+          "A": 3.20,
+          "wiring": "Δ/Y",
+          "power_kW": 0.75,
+          "rpm": 1395,
+          "cos_phi": 0.81,
+          "efficiency": null
+      },
+      {
+          "frequency": 60,
+          "V": 460,
+          "A": 1.80,
+          "wiring": "Y",
+          "power_kW": 0.86,
+          "rpm": 1695,
+          "cos_phi": 0.81,
+          "efficiency": null
+      }
+    ]
+  }

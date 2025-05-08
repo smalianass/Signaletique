@@ -1,0 +1,24 @@
+{
+    "manufacturer": "SIEMENS",
+    "model": "1 LA5106-4AA91",
+    "serial_number": "NrE 7E791 9349 03 001",
+    "norm": ["IEC 100L"],
+    "standard": "IEC",
+    "type": "3~ Mot. 1",
+    "ip_rating": "IP 54",
+    "weight_kg": null,
+    "insulation_class": "B",
+    "ambient_temperature": null,
+    "configurations": [
+      {
+          "frequency": 60,
+          "V": 460,
+          "A": 5.2,
+          "wiring": "Δ",
+          "power_kW": 2.55,
+          "rpm": 1725,
+          "cos_phi": 0.78,
+          "efficiency": null
+      }
+    ]
+  } 
