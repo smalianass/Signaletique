@@ -1,3 +1,14 @@
+@media (max-width: 600px) {
+    #json-output {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    #dynamic-form input {
+        max-width: 100%;
+    }
+}
+
 body
 {
     display: flex;
@@ -115,14 +126,14 @@ button:hover
     background-color: #b20303;
 }
 
-#analyse-container
-{
-    white-space: pre-wrap;
-    overflow-y: visible;
+#analyse-container {
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: auto;
+    box-sizing: border-box;
 }
 
-#json-output
-{
+#json-output {
     font-family: monospace;
     background-color: #f0f0f0;
     padding: 10px;
@@ -130,10 +141,34 @@ button:hover
     overflow-x: auto;
     overflow-y: visible;
     display: block;
+    max-width: 100%;
+    box-sizing: border-box;
+    word-wrap: break-word;
+    white-space: pre-wrap;
 }
 
 #analyse-container pre {
     margin: 0;
     white-space: pre-wrap;
     background-color: transparent;
+}
+
+#dynamic-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#dynamic-form > div {
+  width: 80%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#dynamic-form input {
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 8px;
 }

@@ -12,6 +12,20 @@ const imagePreviewContainer = document.createElement('div');
 imagePreviewContainer.id = 'image-preview-container';
 imagePreviewContainer.style.marginTop = '15px';
 document.body.insertBefore(imagePreviewContainer, document.getElementById('model').parentNode);
+const dynamicForm = document.getElementById('dynamic-form');
+
+const keyLabelsFr = {
+    manufacturer: "Fabricant",
+    model: "Modèle",
+    norm: "Norme(s)",
+    standard: "Standard",
+    type: "Type",
+    ip_rating: "Indice de protection (IP)",
+    insulation_class: "Classe d'isolation",
+    ambient_temperature: "Température ambiante",
+    configurations: "Configurations"
+};
+
 
 function handleFiles(files)
 {
@@ -166,23 +180,115 @@ async function uploadImage()
 // Fonction pour afficher proprement la réponse JSON
 function displayJsonResponse(jsonData)
 {
-    if (jsonData && jsonData.length == 0) {
+    jsonOutput.textContent = '';
+    
+    if (!jsonData || jsonData.length === 0) {
         jsonOutput.textContent = 'Aucune donnée JSON brute reçue.';
         return;
     }
-        console.log("Données JSON à afficher :", jsonData);
-    if (jsonData && Array.isArray(jsonData)) {
-        const jsonObject = {};
-        jsonData.forEach(item => {
-        jsonObject[item.key] = item.value;
-        });
-        jsonOutput.textContent = JSON.stringify(jsonObject, null, 2);
-    } else if (jsonData) {
-        jsonOutput.textContent = JSON.stringify(jsonData, null, 2);
-    } else {
-        jsonOutput.textContent = 'Aucune donnée JSON brute reçue.';
-    }
-    Prism.highlightElement(jsonOutput);
+
+    const internalJson = {};
+    jsonData.forEach(item => {
+        internalJson[item.key] = item.value;
+    });
+
+    const updateJsonOutput = () => {
+        jsonOutput.textContent = JSON.stringify(internalJson, null, 2);
+        Prism.highlightElement(jsonOutput);
+    };
+
+    addForm(jsonData);
+
+    updateJsonOutput();
+}
+
+function addForm(jsonData)
+{
+    dynamicForm.innerHTML = '';
+
+    jsonData.forEach(item => {
+        const container = document.createElement('div');
+        container.style.marginBottom = '1em';
+
+        const label = document.createElement('label');
+        label.textContent = (keyLabelsFr[item.key] || item.key);
+        label.style.fontWeight = 'bold';
+        container.appendChild(label);
+
+        const value = item.value;
+
+        if (Array.isArray(value)) {
+            if (value.length > 0 && typeof value[0] === 'object' && !Array.isArray(value[0])) {
+                value.forEach(
+                    (obj, i) => {
+                        const subContainer = document.createElement('div');
+                        subContainer.style.padding = '8px';
+                        subContainer.style.marginTop = '5px';
+
+                        const subTitle = document.createElement('div');
+                        subTitle.textContent = `Configuration ${i + 1}`;
+                        subTitle.style.fontStyle = 'italic';
+                        subContainer.appendChild(subTitle);
+
+                        for (const subKey in obj) {
+                            const input = document.createElement('input');
+                            input.type = 'text';
+                            input.value = obj[subKey];
+                            input.placeholder = subKey;
+                            input.style.display = 'block';
+                            input.style.marginBottom = '4px';
+
+                            input.addEventListener('input',
+                                (e) => {
+                                    internalJson[item.key][i][subKey] = e.target.value;
+                                    updateJsonOutput();
+                                }
+                            );
+
+                            subContainer.appendChild(input);
+                        }
+
+                        container.appendChild(subContainer);
+                    }
+                );
+            } else {
+                value.forEach(
+                    (val, i) => {
+                        const input = document.createElement('input');
+                        input.type = 'text';
+                        input.value = val;
+                        input.style.display = 'block';
+
+                        input.addEventListener('input',
+                            (e) => {
+                                internalJson[item.key][i] = e.target.value;
+                                updateJsonOutput();
+                            }
+                        );
+
+                        container.appendChild(input);
+                    }
+                );
+            }
+        
+        } else {
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.value = value;
+            input.style.display = 'block';
+
+            input.addEventListener('input',
+                (e) => {
+                    internalJson[item.key] = e.target.value;
+                    updateJsonOutput();
+                }
+            );
+
+            container.appendChild(input);
+        }
+
+        dynamicForm.appendChild(container);
+    });
 }
 
 // Appel la fonction uploadImage lors du clic sur le bouton
