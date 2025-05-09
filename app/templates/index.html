@@ -72,7 +72,10 @@
     <div id="result"></div>
     <div id="analyse-container" style="display: none;">
         <form id="dynamic-form"></form>
-        <pre><code id="json-output" class="language-json"></code></pre>
+        <div id="json-output-wrapper">
+            <button id="copy-json-button" title="Copier le JSON">📋</button>
+            <pre><code id="json-output" class="language-json"></code></pre>
+        </div>
     </div>
 
     <script src="{{ url_for('static', filename='script.js') }}"></script>

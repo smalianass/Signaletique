@@ -13,6 +13,7 @@ imagePreviewContainer.id = 'image-preview-container';
 imagePreviewContainer.style.marginTop = '15px';
 document.body.insertBefore(imagePreviewContainer, document.getElementById('model').parentNode);
 const dynamicForm = document.getElementById('dynamic-form');
+const copyJsonButton = document.getElementById('copy-json-button');
 
 const keyLabelsFr = {
     manufacturer: "Fabricant",
@@ -293,3 +294,21 @@ function addForm(jsonData)
 
 // Appel la fonction uploadImage lors du clic sur le bouton
 uploadButton.addEventListener('click', uploadImage);
+
+copyJsonButton.addEventListener('click',
+    () => {
+        const button = document.getElementById('copy-json-button');
+        const jsonText = document.getElementById('json-output').textContent;
+
+        if (!jsonText) return;
+
+        navigator.clipboard.writeText(jsonText)
+            .then(() => {
+                button.classList.add('copied');
+                setTimeout(() => button.classList.remove('copied'), 1500);
+            })
+            .catch(err => {
+                console.error('Erreur de copie :', err);
+            });
+    }
+);

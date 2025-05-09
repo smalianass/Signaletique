@@ -132,6 +132,12 @@ button:hover
     overflow-x: auto;
     box-sizing: border-box;
 }
+#json-output-wrapper {
+    position: relative;
+    margin: 20px auto;
+    max-width: 800px;
+    width: 90%;
+}
 
 #json-output {
     font-family: monospace;
@@ -143,8 +149,40 @@ button:hover
     display: block;
     max-width: 100%;
     box-sizing: border-box;
-    word-wrap: break-word;
-    white-space: pre-wrap;
+}
+
+#copy-json-button {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: transparent;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: #666;
+    z-index: 2;
+}
+
+#copy-json-button:hover {
+    color: #000;
+}
+
+#copy-json-button.copied::after {
+    content: 'Copié ✔';
+    position: absolute;
+    top: -20px;
+    right: 0;
+    background: #4caf50;
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+
+#copy-json-button.copied {
+    color: #4caf50;
 }
 
 #analyse-container pre {
