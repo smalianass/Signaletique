@@ -1,0 +1,128 @@
+images/annoted/classes.jpg
+images/annoted/siemens101.jpg
+images/annoted/siemens104.jpg
+images/annoted/siemens106.jpg
+images/annoted/siemens107.jpg
+images/annoted/siemens108.jpg
+images/annoted/siemens10.jpg
+images/annoted/siemens110.jpg
+images/annoted/siemens114.jpg
+images/annoted/siemens115.jpg
+images/annoted/siemens118.jpg
+images/annoted/siemens11.jpg
+images/annoted/siemens12.jpg
+images/annoted/siemens13.jpg
+images/annoted/siemens15.jpg
+images/annoted/siemens16.jpg
+images/annoted/siemens17.jpg
+images/annoted/siemens18.jpg
+images/annoted/siemens1.jpg
+images/annoted/siemens20.jpg
+images/annoted/siemens21.jpg
+images/annoted/siemens23.jpg
+images/annoted/siemens22.jpg
+images/annoted/siemens28.jpg
+images/annoted/siemens29.jpg
+images/annoted/siemens30.jpg
+images/annoted/siemens31.jpg
+images/annoted/siemens32.jpg
+images/annoted/siemens33.jpg
+images/annoted/siemens38.jpg
+images/annoted/siemens39.jpg
+images/annoted/siemens41.jpg
+images/annoted/siemens42.jpg
+images/annoted/siemens44.jpg
+images/annoted/siemens46.jpg
+images/annoted/siemens47.jpg
+images/annoted/siemens48.jpg
+images/annoted/siemens49.jpg
+images/annoted/siemens4.jpg
+images/annoted/siemens55.jpg
+images/annoted/siemens56.jpg
+images/annoted/siemens57.jpg
+images/annoted/siemens58.jpg
+images/annoted/siemens59.jpg
+images/annoted/siemens5.jpg
+images/annoted/siemens61.jpg
+images/annoted/siemens62.jpg
+images/annoted/siemens64.jpg
+images/annoted/siemens65.jpg
+images/annoted/siemens66.jpg
+images/annoted/siemens69.jpg
+images/annoted/siemens6.jpg
+images/annoted/siemens70.jpg
+images/annoted/siemens71.jpg
+images/annoted/siemens7.jpg
+images/annoted/siemens80.jpg
+images/annoted/siemens83.jpg
+images/annoted/siemens85.jpg
+images/annoted/siemens87.jpg
+images/annoted/siemens8.jpg
+images/annoted/siemens90.jpg
+images/annoted/siemens92.jpg
+images/annoted/siemens93.jpg
+images/annoted/siemens94.jpg
+images/annoted/siemens95.jpg
+images/annoted/siemens98.jpg
+images/annoted/siemens99.jpg
+images/annoted/siemens+moteur+électrique+kw_11_96.jpg
+images/annoted/siemens+moteur+électrique+kw_11_97.jpg
+images/annoted/siemens+moteur+électrique+kw_12_116.jpg
+images/annoted/siemens+moteur+électrique+kw_14_133.jpg
+images/annoted/siemens+moteur+électrique+kw_15_140.jpg
+images/annoted/siemens+moteur+électrique+kw_16_148.jpg
+images/annoted/siemens+moteur+électrique+kw_16_149.jpg
+images/annoted/siemens+moteur+électrique+kw_18_154.jpg
+images/annoted/siemens+moteur+électrique+kw_19_162.jpg
+images/annoted/siemens+moteur+électrique+kw_19_164.jpg
+images/annoted/siemens+moteur+électrique+kw_20_168.jpg
+images/annoted/siemens+moteur+électrique+kw_21_170.jpg
+images/annoted/siemens+moteur+électrique+kw_22_176.jpg
+images/annoted/siemens+moteur+électrique+kw_23_189.jpg
+images/annoted/siemens+moteur+électrique+kw_24_195.jpg
+images/annoted/siemens+moteur+électrique+kw_25_201.jpg
+images/annoted/siemens+moteur+électrique+kw_26_211.jpg
+images/annoted/siemens+moteur+électrique+kw_27_216.jpg
+images/annoted/siemens+moteur+électrique+kw_28_223.jpg
+images/annoted/siemens+moteur+électrique+kw_29_230.jpg
+images/annoted/siemens+moteur+électrique+kw_30_232.jpg
+images/annoted/siemens+moteur+électrique+kw_31_235.jpg
+images/annoted/siemens+moteur+électrique+kw_33_239.jpg
+images/annoted/siemens+moteur+électrique+kw_3_36.jpg
+images/annoted/siemens+moteur+électrique+kw_34_244.jpg
+images/annoted/siemens+moteur+électrique+kw_35_253.jpg
+images/annoted/siemens+moteur+électrique+kw_38_270.jpg
+images/annoted/siemens+moteur+électrique+kw_39_272.jpg
+images/annoted/siemens+moteur+électrique+kw_40_276.jpg
+images/annoted/siemens+moteur+électrique+kw_42_281.jpg
+images/annoted/siemens+moteur+électrique+kw_43_288.jpg
+images/annoted/siemens+moteur+électrique+kw_46_309.jpg
+images/annoted/siemens+moteur+électrique+kw_47_319.jpg
+images/annoted/siemens+moteur+électrique+kw_48_324.jpg
+images/annoted/siemens+moteur+électrique+kw_50_335.jpg
+images/annoted/siemens+moteur+électrique+kw_51_339.jpg
+images/annoted/siemens+moteur+électrique+kw_52_344.jpg
+images/annoted/siemens+moteur+électrique+kw_53_355.jpg
+images/annoted/siemens+moteur+électrique+kw_54_361.jpg
+images/annoted/siemens+moteur+électrique+kw_5_51.jpg
+images/annoted/siemens+moteur+électrique+kw_5_52.jpg
+images/annoted/siemens+moteur+électrique+kw_55_372.jpg
+images/annoted/siemens+moteur+électrique+kw_56_378.jpg
+images/annoted/siemens+moteur+électrique+kw_57_392.jpg
+images/annoted/siemens+moteur+électrique+kw_58_397.jpg
+images/annoted/siemens+moteur+électrique+kw_6_71.jpg
+images/annoted/siemens+moteur+électrique+kw_7_74.jpg
+images/annoted/siemens+moteur+électrique+kw_8_79.jpg
+images/annoted/siemens+moteur+électrique+kw_9_81.jpg
+images/annoted/siemens motor nameplate_12.jpg
+images/annoted/siemens motor nameplate_29.jpg
+images/annoted/siemens motor nameplate_34.jpg
+images/annoted/siemens motor nameplate_3.jpg
+images/annoted/siemens motor nameplate_41.jpg
+images/annoted/siemens motor nameplate_43.jpg
+images/annoted/siemens motor nameplate_47.jpg
+images/annoted/siemens motor nameplate_48.jpg
+images/annoted/siemens motor nameplate_4.jpg
+images/annoted/siemens motor nameplate_51.jpg
+images/annoted/siemens motor nameplate_6.jpg
+images/annoted/siemens motor nameplate_7.jpg
