@@ -6,6 +6,11 @@ from transformers import AutoModelForCausalLM
 
 app = FastAPI()
 
+"""
+Usage :
+python -m uvicorn app_ovis:app --host 0.0.0.0 --port 8000
+"""
+
 # Charger le modèle
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 model = AutoModelForCausalLM.from_pretrained("AIDC-AI/Ovis2-8B",
@@ -25,9 +30,13 @@ async def predict(
     images = None
 
     # Traitement de l'image
+    print("oui!")
+
     if image:
         try:
-            images = [Image.open(image.file)]
+            img = Image.open(image.file)
+            img = Image.open(image.file).convert("RGB")
+            images = [img]
         except Exception as e:
             return {"error": f"Erreur lors du traitement de l'image : {str(e)}"}
 
@@ -66,5 +75,4 @@ async def predict(
         )[0]
 
         output = text_tokenizer.decode(output_ids, skip_special_tokens=True)
-
     return {"output": output}
