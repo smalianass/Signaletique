@@ -1,14 +1,23 @@
-from transformers import AutoModelForVision2Seq, AutoTokenizer
+
 import torch
 from PIL import Image
+from transformers import AutoModelForCausalLM
 
-# Chargement du modèle et du tokenizer
-model = AutoModelForVision2Seq.from_pretrained("OpenGVLab/InternVL3-9B")
-tokenizer = AutoTokenizer.from_pretrained("OpenGVLab/InternVL3-9B")
+# load model
+model = AutoModelForCausalLM.from_pretrained("AIDC-AI/Ovis2-4B",
+                                             torch_dtype=torch.bfloat16,
+                                             multimodal_max_length=32768,
+                                             trust_remote_code=True).cuda()
+text_tokenizer = model.get_text_tokenizer()
+visual_tokenizer = model.get_visual_tokenizer()
 
+# single-image input
 # Chemin de l'image
-image_path = '/home/signaletique/Documents/signaletique/test/test1/5.webp'
+image_path = '/home/signaletique/Documents/signaletique/tests/test1/7.webp'
 image = Image.open(image_path)
+images = [image]
+
+max_partition = 9
 
 # Texte d'instruction pour récupérer le texte dans un format JSON structuré
 text = '''Récupère le texte en format json en extrayant les différentes configurations possibles en fonction 
@@ -48,16 +57,31 @@ Par exemple :
       }
     ]
   }'''
-
-# Fusion de l'image et du texte dans une requête
 query = f'<image>\n{text}'
 
-# Prétraitement de l'image et du texte
-inputs = tokenizer(images=image, text=query, return_tensors="pt")
 
-# Exécution du modèle
-with torch.no_grad():
-    outputs = model.generate(**inputs)
+# format conversation
+prompt, input_ids, pixel_values = model.preprocess_inputs(query, images, max_partition=max_partition)
+attention_mask = torch.ne(input_ids, text_tokenizer.pad_token_id)
+input_ids = input_ids.unsqueeze(0).to(device=model.device)
+attention_mask = attention_mask.unsqueeze(0).to(device=model.device)
+if pixel_values is not None:
+    pixel_values = pixel_values.to(dtype=visual_tokenizer.dtype, device=visual_tokenizer.device)
+pixel_values = [pixel_values]
 
-# Affichage de la sortie
-print(outputs)
+# generate output
+with torch.inference_mode():
+    gen_kwargs = dict(
+        max_new_tokens=1024,
+        do_sample=False,
+        top_p=None,
+        top_k=None,
+        temperature=None,
+        repetition_penalty=None,
+        eos_token_id=model.generation_config.eos_token_id,
+        pad_token_id=text_tokenizer.pad_token_id,
+        use_cache=True
+    )
+    output_ids = model.generate(input_ids, pixel_values=pixel_values, attention_mask=attention_mask, **gen_kwargs)[0]
+    output = text_tokenizer.decode(output_ids, skip_special_tokens=True)
+    print(f'Output:\n{output}')
