@@ -1,0 +1,27 @@
+{
+    "manufacturer": "SIEMENS",
+    "model": "1 LA5106-4AA91",
+    "serial_number": "Nr. 791.9349 03 001",
+    "norm": ["IEC 100L", "IEC 60034"],
+    "standard": "CE",
+    "type": "3~ Motor",
+    "ip_rating": 54,
+    "frequency": 50,
+    "V": 460,
+    "A": 5.2,
+    "wiring": "Δ",
+    "power_kW": 2.55,
+    "rpm": 1725,
+    "cos_phi": 0.78,
+    "efficiency": null,
+    "configurations": [
+      {
+          "V": 460,
+          "A": 5.2,
+          "wiring": "Δ",
+          "power_kW": 2.55,
+          "rpm": 1725,
+          "cos_phi": 0.78
+      }
+    ]
+}

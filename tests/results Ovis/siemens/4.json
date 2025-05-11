@@ -1,0 +1,44 @@
+{
+    "manufacturer": "SIEMENS",
+    "model": "IE3",
+    "serial_number": "1E10031DA335AB4-Z|UD 1503/1709634-001-001",
+    "norm": ["EN 60034", "IEC 60034"],
+    "standard": "CE",
+    "type": "3~ Motor",
+    "ip_rating": 55,
+    "weight_kg": 84,
+    "insulation_class": "F",
+    "ambient_temperature": "-20°C < TAMB <= 45°C",
+    "configurations": [
+      {
+        "frequency": 50,
+        "V": 415,
+        "A": 26.0,
+        "wiring": "Δ",
+        "power_kW": 15.0,
+        "rpm": 2960,
+        "cos_phi": 0.87,
+        "efficiency": 91.9
+      },
+      {
+        "frequency": 60,
+        "V": 480,
+        "A": 26.0,
+        "wiring": "Δ",
+        "power_kW": 17.3,
+        "rpm": 3555,
+        "cos_phi": 0.88,
+        "efficiency": 91.7
+      },
+      {
+        "frequency": 60,
+        "V": 480,
+        "A": 23.0,
+        "wiring": "Δ",
+        "power_kW": 15.0,
+        "rpm": 3565,
+        "cos_phi": 0.87,
+        "efficiency": 91.0
+      }
+    ]
+  }
