@@ -1,0 +1,49 @@
+{
+    "manufacturer": "Nord",
+    "model": "SK 90L/4",
+    "serial_number": "NM 34711637/0013",
+    "norm": ["EN 60034", "IEC 38"],
+    "standard": "CE",
+    "type": "3~Mot",
+    "ip_rating": 55,
+    "insulation_class": "F",
+    "configurations": [
+      {
+        "frequency": 50,
+        "V": "230/400",
+        "A": "6.30/3.64",
+        "wiring": "Δ/Y",
+        "power_kW": 1.50,
+        "rpm": 1385,
+        "cos_phi": 0.80
+      },
+      {
+        "frequency": 60,
+        "V": "265/460",
+        "A": "6.10/3.50",
+        "wiring": "Δ/Y",
+        "power_kW": 1.73,
+        "rpm": 1660,
+        "cos_phi": 0.80
+      },
+      {
+        "frequency": 50,
+        "V": "220-240/380-420",
+        "A": "6.40-6.40/3.70-3.70",
+        "wiring": "Δ/Y",
+        "power_kW": 1.50,
+        "rpm": 1385,
+        "cos_phi": 0.80
+      },
+      {
+        "frequency": 60,
+        "V": "440-480",
+        "A": "3.40-3.70",
+        "wiring": "Y",
+        "power_kW": 1.73,
+        "rpm": 1660,
+        "cos_phi": 0.80
+      }
+    ]
+  }
+  
