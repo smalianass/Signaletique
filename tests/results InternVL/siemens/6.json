@@ -1,0 +1,54 @@
+{
+    "manufacturer": "SIEMENS",
+    "model": "1LE10031DA622AB4-Z",
+    "serial_number": "UD 1406/1638441-001-001",
+    "norm": ["IEC 60034", "EN 60034"],
+    "standard": "CE",
+    "type": "3~ Motor",
+    "ip_rating": 55,
+    "weight_kg": 120,
+    "insulation_class": "F",
+    "ambient_temperature": "-20°C <= TAMB <= 40°C",
+    "configurations": [
+        {
+            "frequency": 50,
+            "V": 230,
+            "A": 65,
+            "wiring": "Y",
+            "power_kW": 22.0,
+            "rpm": 2950,
+            "cos_phi": 0.91,
+            "efficiency": 92.7
+        },
+        {
+            "frequency": 50,
+            "V": 400,
+            "A": 37.5,
+            "wiring": "Y",
+            "power_kW": 22.0,
+            "rpm": 2950,
+            "cos_phi": 0.91,
+            "efficiency": 92.7
+        },
+        {
+            "frequency": 60,
+            "V": 460,
+            "A": 37.5,
+            "wiring": "Y",
+            "power_kW": 25.3,
+            "rpm": 3550,
+            "cos_phi": 0.92,
+            "efficiency": 91.7
+        },
+        {
+            "frequency": 60,
+            "V": 460,
+            "A": 33.5,
+            "wiring": "Y",
+            "power_kW": 22.0,
+            "rpm": 3560,
+            "cos_phi": 0.90,
+            "efficiency": 91.7
+        }
+    ]
+}

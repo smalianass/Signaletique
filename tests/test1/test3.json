@@ -1,0 +1,44 @@
+{
+    "manufacturer": "SIEMENS",
+    "model": "1AV2116A",
+    "serial_number": "1LE10011B A635AB4-Z|UD 1612/1880090-097-001",
+    "norm": ["EN 60034", "IEC 60034"],
+    "standard": "CE",
+    "type": "3~ MOT",
+    "ip_rating": 55,
+    "weight_kg": 34,
+    "insulation_class": "Th.CI. 155(F)",
+    "ambient_temperature": "-20° C <=TAMB<=45° C",
+    "configurations": [
+      {
+          "frequency": 50,
+          "V": 415,
+          "A": 10.0,
+          "wiring": "Δ",
+          "power_kW": 5.5,
+          "rpm": 2945,
+          "cos_phi": 0.88,
+          "efficiency": 87.0
+      },
+      {
+          "frequency": 60,
+          "V": 480,
+          "A": 9.6,
+          "wiring": "Δ",
+          "power_kW": 6.3,
+          "rpm": 3540,
+          "cos_phi": 0.89,
+          "efficiency": 88.5
+      },
+      {
+          "frequency": 60,
+          "V": 480,
+          "A": 8.6,
+          "wiring": "Δ",
+          "power_kW": 5.5,
+          "rpm": 3550,
+          "cos_phi": 0.87,
+          "efficiency": 88.5
+      }
+    ]
+  }

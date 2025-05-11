@@ -1,0 +1,24 @@
+{
+    "manufacturer": "SIEMENS",
+    "model": "FDU1306/2157901 010",
+    "serial_number": "2KJ1001-1CE13-1AJ1-Z",
+    "norm": ["EN 60034", "IEC 60034"],
+    "standard": "CE",
+    "type": "3~ Motor",
+    "ip_rating": 55,
+    "weight_kg": 13.6,
+    "insulation_class": "Th.CI.155(F)",
+    "ambient_temperature": null,
+    "configurations": [
+      {
+          "frequency": 50,
+          "V": 230,
+          "A": 1.82,
+          "wiring": "D/Y",
+          "power_kW": 0.37,
+          "rpm": 1370,
+          "cos_phi": 0.78,
+          "efficiency": null
+      }
+    ]
+  } 
