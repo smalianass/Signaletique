@@ -13,7 +13,7 @@ visual_tokenizer = model.get_visual_tokenizer()
 
 # single-image input
 # Chemin de l'image
-image_path = '/home/signaletique/Documents/signaletique/tests/test1/7.webp'
+image_path = '/home/signaletique/Documents/signaletique/tests/Nord test/7.webp'
 image = Image.open(image_path)
 images = [image]
 

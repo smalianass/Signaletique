@@ -1,0 +1,24 @@
+{
+    "manufacturer": "NORD",
+    "model": "SK02040AZBD-71L/4 TF MS",
+    "serial_number": "200473805-100 11938797",
+    "norm": ["EN 60034", "IEC 60034"],
+    "standard": "CE",
+    "type": "Getriebebau",
+    "ip_rating": null,
+    "weight_kg": null,
+    "insulation_class": "F",
+    "ambient_temperature": null,
+    "configurations": [
+      {
+          "frequency": 50,
+          "V": 28.55,
+          "A": 48.0,
+          "wiring": "M1",
+          "power_kW": 5.5,
+          "rpm": 2880,
+          "cos_phi": null,
+          "efficiency": null
+      }
+    ]
+}

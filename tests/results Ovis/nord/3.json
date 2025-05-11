@@ -1,0 +1,24 @@
+{
+    "manufacturer": "NORD DRIVESYSTEMS",
+    "model": "Type SK OF-71L/4",
+    "serial_number": "22247372",
+    "norm": ["EN 60034", "IEC 60034"],
+    "standard": "CE",
+    "type": "3~ Motor",
+    "ip_rating": null,
+    "weight_kg": 12,
+    "insulation_class": "F",
+    "ambient_temperature": null,
+    "configurations": [
+      {
+        "frequency": 50,
+        "V": 220,
+        "A": 0.130,
+        "wiring": "CLP",
+        "power_kW": 0.37,
+        "rpm": 81,
+        "cos_phi": null,
+        "efficiency": null
+      }
+    ]
+  }

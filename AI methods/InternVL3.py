@@ -6,7 +6,7 @@ import torch
 
 model = 'OpenGVLab/InternVL3-2B'
 
-image_path = '/home/signaletique/Documents/signaletique/test1/7.webp'
+image_path = '/home/signaletique/Documents/signaletique/tests/Nord test/7.webp'
 image = Image.open(image_path)
 
 question = '''<image>\nRécupère le texte en format json en extrayant les différentes configurations possibles en fonction 
