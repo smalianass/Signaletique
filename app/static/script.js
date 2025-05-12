@@ -19,6 +19,8 @@ const keyLabelsFr = {
     manufacturer: "Fabricant",
     model: "Modèle",
     norm: "Norme(s)",
+    serial_number: "Numéro de série",
+    weight_kg: "Poids (kg)",
     standard: "Standard",
     type: "Type",
     ip_rating: "Indice de protection (IP)",

@@ -10,17 +10,14 @@ class OvisModel:
         self.api_url = api_url
 
     def analyze_image(self, base64_image: str, prompt: str) -> Optional[Dict[str, Any]]:
-        print("begin")
         try:
             image_data: str = base64_image
             files: Dict[str, Any] = {
-                
                 "image": ("image.jpg", base64.b64decode(image_data), "image/jpeg")
             }
             data: Dict[str, str] = {
                 "prompt": prompt
             }
-            print("milieu")
             response: requests.Response = requests.post(self.api_url, files=files, data=data)
             print("Requête envoyée, réponse brute :", response.text)
             if response.status_code == 200:
@@ -38,4 +35,3 @@ class OvisModel:
         except Exception as e:
             print(f"Erreur dans l'analyse de l'image : {e}")
             return None
-
