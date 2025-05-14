@@ -3,10 +3,10 @@ from typing import Optional, Dict, Any
 import base64
 import json
 
-class OvisModel:
+class LocalModel:
     api_url: str
 
-    def __init__(self, api_url: str = "http://localhost:8000/api/ovis/predict"):
+    def __init__(self, api_url: str):
         self.api_url = api_url
 
     def analyze_image(self, base64_image: str, prompt: str) -> Optional[Dict[str, Any]]:

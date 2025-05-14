@@ -1,5 +1,5 @@
 from flask import Flask, request, jsonify, render_template
-from main.models import LanguageModel, OpenAIModel, GeminiModel, OvisModel
+from main.models import LanguageModel, OpenAIModel, GeminiModel, LocalModel, OVIS_API_URL, INTERNVL_API_URL
 from main.lib import allowed_file, encode_image
 from typing import Optional, List, Dict, Any
 
@@ -17,7 +17,9 @@ def upload_file():
     elif model_choice == "gemini":
         llm_model = GeminiModel()
     elif model_choice == "ovis":
-        llm_model = OvisModel()
+        llm_model = LocalModel(OVIS_API_URL)
+    elif model_choice == "internvl":
+        llm_model = LocalModel(INTERNVL_API_URL)
     else:
         return jsonify({'error': f'Modèle LLM non supporté: {model_choice}'}), 400
 

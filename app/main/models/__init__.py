@@ -1,6 +1,13 @@
 from .base import LanguageModel
 from .openai_model import OpenAIModel
 from .gemini_model import GeminiModel
-from .ovis_model import OvisModel
+from .local_model import LocalModel
 
-__all__ = ["LanguageModel", "OpenAIModel", "GeminiModel", "OvisModel"]
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+OVIS_API_URL = os.environ.get("OVIS_API_URL")
+INTERNVL_API_URL = os.environ.get("INTERNVL_API_URL")
+
+__all__ = ["LanguageModel", "OpenAIModel", "GeminiModel", "LocalModel"]
