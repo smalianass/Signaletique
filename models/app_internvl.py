@@ -33,9 +33,7 @@ async def predict(
         except Exception as e:
             return {"error": f"Erreur lors du traitement de l'image : {str(e)}"}
 
-    # Construction du prompt
-    query = f'<image>\n{prompt}'
 
     pipe = pipeline(model, backend_config=TurbomindEngineConfig(session_len=16384, tp=1), chat_template_config=ChatTemplateConfig(model_name='internvl2_5'))
-    output = pipe((query, image))
+    output = pipe((prompt, images))
     return {"output": output}
