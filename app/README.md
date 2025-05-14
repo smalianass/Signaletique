@@ -45,7 +45,13 @@ Avant de commencer, assurez-vous d'avoir les éléments suivants installés :
     ```
     OPENAI_API_KEY=VOTRE_CLE_API
     GEMINI_API_KEY=VOTRE_CLE_API
+    OVIS_API_URL=http://localhost:8000/api/ovis/predict
+    INTERNVL_API_URL=http://localhost:8000/api/internvl/predict
     ```
+
+    `OVIS_API_URL` et `INTERNVL_API_URL` correspondent aux URLs actuelles sur lesquelles sont exposées les modèles locaux.
+    Pour que ces modèles fonctionnes, leur scripts python doivent être lancés pouvoir être utilisés.
+    Pour cela, veuillez lire le README de modèle.
 
     #### Obtenir une clé API OpenAI
 
