@@ -30,8 +30,6 @@ async def predict(
     images = None
 
     # Traitement de l'image
-    print("oui!")
-
     if image:
         try:
             img = Image.open(image.file)
